@@ -1,5 +1,7 @@
 # LINE for Firefox(非官方移植)
 
+**其他语言 / Other languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [ไทย](README.th.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Bahasa Indonesia](README.id.md) · [Español](README.es.md)
+
 > **非官方移植,与 LINE 官方无关。** 本项目让 **LINE 官方 Chrome 扩展**
 > (v3.7.2)可以在 Mozilla Firefox 中运行。LINE 名称与图标是 LY Corporation
 > 的商标。发布产物中的应用代码版权归 LY Corporation 所有,保留全部权利,
@@ -47,3 +49,12 @@ python -I scripts/package_xpi.py  firefox line-3.7.2-firefox.xpi
 - LINE 应用代码:© LY Corporation,保留所有权利,仅为互操作原样分发。
 - 本仓库自有文件(`glue/`、`patches/`、`scripts/`、`docs/`):MIT 许可。
 - "LINE" 名称与图标为 LY Corporation 商标,此处作描述性使用。
+
+## 赞助商
+
+本项目由以下公司赞助并持续维护:
+
+**[河南创为铁路器材有限公司](https://www.chuangwit.com)**
+🔗 https://www.chuangwit.com
+
+位于中国河南洛阳的铁路接触网器材制造商(本扩展的移植与维护由其支持)。

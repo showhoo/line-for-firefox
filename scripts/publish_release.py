@@ -20,6 +20,7 @@ REPO = 'line-for-firefox'
 TOPICS = ['firefox', 'firefox-extension', 'line', 'mv2', 'unofficial', 'port']
 DESCRIPTION = ('Unofficial Firefox port of LINE\'s official Chrome extension '
                '(MV2). Not affiliated with LINE or LY Corporation.')
+HOMEPAGE = 'https://www.chuangwit.com'
 API = 'https://api.github.com'
 
 
@@ -75,9 +76,11 @@ def main():
             sys.exit(f'repo create failed: {code} {d}')
         print('repo created:', d['html_url'])
 
-    # 2. topics
+    # 2. topics + homepage (sponsor site, shown next to the About title)
     call('PUT', f'{API}/repos/{OWNER}/{REPO}/topics', tok,
          payload={'names': TOPICS})
+    call('PATCH', f'{API}/repos/{OWNER}/{REPO}', tok,
+         payload={'homepage': HOMEPAGE})
 
     # 3. ensure release
     code, d = call('GET', f'{API}/repos/{OWNER}/{REPO}/releases/tags/{tag}', tok)

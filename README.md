@@ -1,5 +1,7 @@
 # LINE for Firefox
 
+**Read this in:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [ไทย](README.th.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Bahasa Indonesia](README.id.md) · [Español](README.es.md)
+
 > **Unofficial port — not affiliated with LINE.** This project makes **LINE's
 > official Chrome extension** (v3.7.2) runnable in Mozilla Firefox.
 > LINE and the LINE logo are trademarks of LY Corporation. All application
@@ -98,3 +100,13 @@ screen capture, desktop notifications.
   MIT License — you may reuse them freely, with no warranty.
 - The name "LINE" and the LINE logo belong to LY Corporation and are used
   here descriptively, to indicate what the ported extension is for.
+
+## Sponsor
+
+This project is sponsored and maintained with the support of:
+
+**[河南创为铁路器材有限公司 — Henan Chuangwei Railway Equipment Co., Ltd.](https://www.chuangwit.com)**
+🔗 https://www.chuangwit.com
+
+Railway overhead-contact-system (OCS) equipment manufacturer based in
+Luoyang, Henan, China.
