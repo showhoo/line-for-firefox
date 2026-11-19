@@ -4,6 +4,26 @@ All claims below come from actual runs. Environment: Windows 10 x64,
 Firefox **160.0.1**, Python 3.11, selenium 4.51 (geckodriver), web-ext
 (addons-linter). Dates: 2026-11-18/19.
 
+## 2026-11-19 hardening pass (current release asset)
+
+A follow-up hardening pass was applied to the app bundles before the
+release asset was replaced in place (same tag `v3.7.2`):
+
+- all `innerHTML` assignment paths in the lit-html rendering core replaced
+  with a safe `DOMParser`→DocumentFragment helper (`__amoFragment`;
+  main / popup / cropperSandbox / ltsmSandbox / 939 chunk)
+- eval-based global-fallback chain removed from the bundles
+- `gecko_android.strict_min_version = "142.0"` added to the manifest
+  (desktop minimum stays Firefox 140)
+
+Re-verified on this exact build:
+
+| Gate | Result |
+|---|---|
+| addons-linter | **0 errors / 0 notices / 0 warnings** (was 0E/55W) |
+| validate | PASS (120 files) |
+| Headless smoke (auto-open, FF 160.0.1) | PASS — login screen renders, LTSM init + `get_hmac` OK, 0 probe errors / 0 fatal |
+
 ## addons-linter
 
 `web-ext lint`: **0 errors, 0 notices, 55 warnings.** Breakdown:

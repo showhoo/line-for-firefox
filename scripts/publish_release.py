@@ -25,6 +25,11 @@ API = 'https://api.github.com'
 
 
 def gh_token():
+    # 1) GH_TOKEN env (exported from the key vault runner), 2) GCM fallback
+    import os
+    env = os.environ.get('GH_TOKEN')
+    if env:
+        return env
     p = subprocess.run(['git', 'credential', 'fill'],
                        input='protocol=https\nhost=github.com\n\n',
                        capture_output=True, text=True,
@@ -32,7 +37,7 @@ def gh_token():
     for line in p.stdout.splitlines():
         if line.startswith('password='):
             return line.split('=', 1)[1]
-    sys.exit('no GitHub token in credential manager')
+    sys.exit('no GitHub token (set GH_TOKEN or fix credential manager)')
 
 
 def call(method, url, token, payload=None, raw=None, content_type=None):
