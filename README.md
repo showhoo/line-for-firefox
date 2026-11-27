@@ -105,8 +105,8 @@ screen capture, desktop notifications.
 
 This project is sponsored and maintained with the support of:
 
-**[河南创为铁路器材有限公司 — Henan Chuangwei Railway Equipment Co., Ltd.](https://www.chuangwit.com)**
-🔗 https://www.chuangwit.com
+**[ISOT — Intelligence Standards of Tomorrow (伊索特SI研究院)](https://isot.si)**
+🔗 https://isot.si
 
-Railway overhead-contact-system (OCS) equipment manufacturer based in
-Luoyang, Henan, China.
+Independent standards-intelligence initiative tracking how emerging
+technology is specified, measured, and judged.
