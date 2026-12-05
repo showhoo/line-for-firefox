@@ -105,8 +105,18 @@ screen capture, desktop notifications.
 
 This project is sponsored and maintained with the support of:
 
-**[ISOT — Intelligence Standards of Tomorrow (伊索特SI研究院)](https://isot.si)**
-🔗 https://isot.si
+**[Tiwa Labs (tiwa.si / 提瓦智能)](https://tiwa.si/)**
+🔗 https://tiwa.si
 
-Independent standards-intelligence initiative tracking how emerging
-technology is specified, measured, and judged.
+Independent research and engineering studio building browser extensions,
+AI tooling, and open technical references.
+
+<p>
+  <a href="https://tiwa.si/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://tiwa.si/assets/brand/badge-maintained-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://tiwa.si/assets/brand/badge-maintained-light.svg">
+      <img alt="Maintained by tiwa.si" src="https://tiwa.si/assets/brand/badge-maintained-dark.svg" height="28">
+    </picture>
+  </a>
+</p>
