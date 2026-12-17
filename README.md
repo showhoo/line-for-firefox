@@ -105,18 +105,18 @@ screen capture, desktop notifications.
 
 This project is sponsored and maintained with the support of:
 
-**[Tiwa Labs (tiwa.si / 提瓦智能)](https://tiwa.si/)**
-🔗 https://tiwa.si
+**[isot.si](https://isot.si/)**
+🔗 https://isot.si
 
 Independent research and engineering studio building browser extensions,
 AI tooling, and open technical references.
 
 <p>
-  <a href="https://tiwa.si/">
+  <a href="https://isot.si/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://tiwa.si/assets/brand/badge-maintained-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://tiwa.si/assets/brand/badge-maintained-light.svg">
-      <img alt="Maintained by tiwa.si" src="https://tiwa.si/assets/brand/badge-maintained-dark.svg" height="28">
+      <source media="(prefers-color-scheme: dark)" srcset="https://isot.si/assets/brand/badge-maintained-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://isot.si/assets/brand/badge-maintained-light.svg">
+      <img alt="Powered by isot.si" src="https://isot.si/assets/brand/badge-maintained-dark.svg" height="28">
     </picture>
   </a>
 </p>
